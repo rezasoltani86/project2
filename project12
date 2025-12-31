@@ -1,0 +1,18 @@
+#include <iostream>
+#include <string>  // برای کار با رشته‌ها
+#include <algorithm>  // برای استفاده از تابع reverse
+using namespace std;
+
+int main() {
+    string text;
+
+    cout << "Enter a string: ";
+    getline(cin, text);  // گرفتن ورودی با امکان داشتن فاصله (space)
+
+    // معکوس کردن رشته با استفاده از تابع reverse از کتابخانه <algorithm>
+    reverse(text.begin(), text.end());
+
+    cout << "Reversed string: " << text << endl;
+
+    return 0;
+}
